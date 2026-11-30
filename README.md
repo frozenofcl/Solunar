@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Frozen-47/Solunar/stargazers"><img src="https://img.shields.io/github/stars/Frozen-47/Solunar?style=for-the-badge&color=8A2BE2" alt="GitHub stars"></a>
-  <a href="https://github.com/Frozen-47/Solunar/blob/main/LICENSE"><img src="https://img.shields.io/github/license/Frozen-47/Solunar?style=for-the-badge&color=blue" alt="License"></a>
+  <a href="https://github.com/frozenofcl/Solunar/stargazers"><img src="https://img.shields.io/github/stars/frozenofcl/Solunar?style=for-the-badge&color=8A2BE2" alt="GitHub stars"></a>
+  <a href="https://github.com/frozenofcl/Solunar/blob/main/LICENSE"><img src="https://img.shields.io/github/license/frozenofcl/Solunar?style=for-the-badge&color=blue" alt="License"></a>
   <img src="https://img.shields.io/badge/Vencord-Compatible-success?style=for-the-badge&logo=discord&logoColor=white&color=5865F2" alt="Vencord Compatible">
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-darkgreen?style=for-the-badge" alt="Platforms">
 </p>
@@ -61,11 +61,11 @@ You can load these themes dynamically into Vencord by importing the raw GitHub C
 2. Under **Online Themes**, paste one of the following URLs:
    * **Wings of Silence:**
      ```link
-     https://cdn.jsdelivr.net/gh/Frozen-47/solunar@main/vencord_themes/WingsofSilence.css
+     https://cdn.jsdelivr.net/gh/frozenofcl/solunar@main/vencord_themes/WingsofSilence.css
      ```
    * **Death Note (L):**
      ```link
-     https://cdn.jsdelivr.net/gh/Frozen-47/solunar@main/vencord_themes/DeathNote.css
+     https://cdn.jsdelivr.net/gh/frozenofcl/solunar@main/vencord_themes/DeathNote.css
      ```
 3. Click **Add Theme** or press Enter. The theme will load instantly!
 
@@ -128,7 +128,7 @@ Here is a list of the primary variables you can adjust:
 ## 🤝 Contributing & Support
 
 If you run into any layout issues, broken selectors (due to Discord client updates), or want to suggest new customizations:
-1. Check the [Issues](https://github.com/Frozen-47/Solunar/issues) page to see if someone has already reported the bug.
+1. Check the [Issues](https://github.com/frozenofcl/Solunar/issues) page to see if someone has already reported the bug.
 2. Submit a Pull Request if you'd like to update selectors or add features to the core theme files.
 
 ---

@@ -1,5 +1,5 @@
-@import url("https://cdn.jsdelivr.net/gh/Frozen-47/solunar@main/theme/main.css");
-@import url("https://cdn.jsdelivr.net/gh/Frozen-47/solunar@main/theme/vencord.css");
+@import url("https://cdn.jsdelivr.net/gh/frozenofcl/solunar@main/theme/main.css");
+@import url("https://cdn.jsdelivr.net/gh/frozenofcl/solunar@main/theme/vencord.css");
 
 :root {
   --main-color: #53565A;
@@ -14,7 +14,7 @@
   --offline-color: #555555;
 
   --background-shading-percent: 100%;
-  --background-image: url(https://raw.githubusercontent.com/Frozen-47/solunar/main/images/WingsofSilence.png);
+  --background-image: url(https://raw.githubusercontent.com/frozenofcl/solunar/main/images/WingsofSilence.png);
   --background-position: center;
   --background-size: cover;
   --background-attachment: fixed;

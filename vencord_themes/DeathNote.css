@@ -4,8 +4,8 @@
    Monochromatic darkness, gothic red accents, old-script soul
    ============================================================ */
 
-@import url("https://cdn.jsdelivr.net/gh/Frozen-47/solunar@main/theme/main.css");
-@import url("https://cdn.jsdelivr.net/gh/Frozen-47/solunar@main/theme/vencord.css");
+@import url("https://cdn.jsdelivr.net/gh/frozenofcl/solunar@main/theme/main.css");
+@import url("https://cdn.jsdelivr.net/gh/frozenofcl/solunar@main/theme/vencord.css");
 @import url("https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&display=swap");
 
 :root {
@@ -24,7 +24,7 @@
 
   /* ── Background ── */
   --background-shading-percent: 100%;
-  --background-image: url(https://raw.githubusercontent.com/Frozen-47/solunar/main/images/L.png);
+  --background-image: url(https://raw.githubusercontent.com/frozenofcl/solunar/main/images/L.png);
   --background-position: center;
   --background-size: cover;
   --background-attachment: fixed;
@@ -47,7 +47,7 @@
   --user-modal-filter: var(--background-filter);
 
   /* ── Home Icon — the L glyph ── */
-  --home-icon: url("https://raw.githubusercontent.com/Frozen-47/solunar/main/images/WingsofSilence.png");
+  --home-icon: url("https://raw.githubusercontent.com/frozenofcl/solunar/main/images/WingsofSilence.png");
   --home-size: cover;
 
   /* ── Typography ── */
