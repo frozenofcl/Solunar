@@ -131,6 +131,20 @@ If you run into any layout issues, broken selectors (due to Discord client updat
 1. Check the [Issues](https://github.com/frozenofcl/Solunar/issues) page to see if someone has already reported the bug.
 2. Submit a Pull Request if you'd like to update selectors or add features to the core theme files.
 
+<hr>
+
+<p align="center">
+  <a href="https://frozenn.in">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/frozenofcl/Archive/main/frozen-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/frozenofcl/Archive/main/frozen-light.svg">
+      <img alt="Frozen" src="https://raw.githubusercontent.com/frozenofcl/Archive/main/frozen-light.svg">
+    </picture>
+  </a>
+</p>
+
+<hr>
+
 ---
 
 ### 📜 License
