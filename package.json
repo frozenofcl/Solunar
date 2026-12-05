@@ -9,10 +9,9 @@
     "url": "https://github.com/solunarofcl/Solunar.git"
   },
   "scripts": {
-    "build": "npm run build:theme && npm run build:addons",
+    "build": "npm run build:theme",
     "build:theme": "sass src:theme --load-path=src --style=compressed --no-source-map && postcss theme/*.css -d theme/ -u autoprefixer --no-map",
     "build:theme-expanded": "sass src:theme --load-path=src --style=expanded --no-source-map && postcss theme/*.css -d theme/ -u autoprefixer --no-map",
-    "build:addons": "sass addons-src:addons --load-path=src --style=expanded --no-source-map && postcss addons/*.css -d addons/ -u autoprefixer --no-map",
     "format": "prettier --write ."
   },
   "devDependencies": {
