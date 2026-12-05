@@ -1,0 +1,44 @@
+@use 'start' as *;
+@use 'backend' as *;
+
+$solunar-mark: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20height%3D%2224px%22%20viewBox%3D%220%20-960%20960%20960%22%20width%3D%2224px%22%20fill%3D%22%23e3e3e3%22%3E%3Cpath%20d%3D%22M337.5-463Q311-498%20289-537q-5%2014-6.5%2028.5T281-480q0%2083%2058%20141t141%2058q14%200%2028.5-2t28.5-6q-39-22-74-48.5T396-396q-32-32-58.5-67ZM567-364.5Q630-328%20702-308q-40%2051-98%2079.5T481-200q-117%200-198.5-81.5T201-480q0-65%2028.5-123t79.5-98q20%2072%2056.5%20135T453-452q51%2051%20114%2087.5ZM743-380q-20-5-39.5-11T665-405q8-18%2011.5-36.5T680-480q0-83-58.5-141.5T480-680q-20%200-38.5%203.5T405-665q-8-19-13.5-38T381-742q24-9%2049-13.5t51-4.5q117%200%20198.5%2081.5T761-480q0%2026-4.5%2051T743-380ZM440-840v-120h80v120h-80Zm0%20840v-120h80V0h-80Zm323-706-57-57%2085-84%2057%2056-85%2085ZM169-113l-57-56%2085-85%2057%2057-85%2084Zm671-327v-80h120v80H840ZM0-440v-80h120v80H0Zm791%20328-85-85%2057-57%2084%2085-56%2057ZM197-706l-84-85%2056-57%2085%2085-57%2057Zm199%20310Z%22/%3E%3C/svg%3E");
+
+// Solunar Watermark
+#{c(settings sidebarInfo)} {
+  &::after {
+    content: '';
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    background-image: $solunar-mark;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    color: cv('text.muted');
+    font-size: 12px;
+    line-height: calc(4 / 3);
+    font-weight: 400;
+    font-family: var(--font-primary);
+  }
+}
+:is(#{c(main themeDark)}, #{c(main themeLight)}):not(#{c(os mac)}) {
+  #{c(title leading container)} {
+    &::before {
+      content: '';
+      display: inline-block;
+      width: 24px;
+      height: 24px;
+      background-image: $solunar-mark;
+      background-size: contain;
+      background-repeat: no-repeat;
+      background-position: center;
+      position: static;
+      margin-left: 10px;
+      font-size: 16px;
+      font-weight: 600;
+      color: cv('text.normal');
+      order: 2;
+      filter: drop-shadow(0 0 5px cv('color.main'));
+    }
+  }
+}

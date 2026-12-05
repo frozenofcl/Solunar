@@ -1,0 +1,15 @@
+// These get left in a nice, neat location.
+$version: '1.0.0';
+$themeName: 'Solunar';
+$author: 'frozenofcl';
+$desc: 'Highly customizable glassmorphic Discord theme';
+$desc_bd: 'for BetterDiscord.'; // BetterDiscord default description.
+$desc_vc: 'for Vencord.'; // Vencord default description.
+$desc_generic: 'for BetterDiscord and Vencord.';
+$src: 'https://github.com/solunarofcl/Solunar';
+$website: 'https://cdn.jsdelivr.net/gh/solunarofcl/Solunar@main/theme'; // CSS @import host
+$invite: '';
+
+$main_import: 'main.css'; // Base import filename
+$bd_import: 'betterdiscord.css'; // BetterDiscord's import filename
+$vc_import: 'vencord.css'; // Vencord's import filename

@@ -1,0 +1,25 @@
+@use 'backend' as *;
+
+/*member list, profile*/
+#{c(avatar mask)} rect {
+  // OFFLINE
+  &[fill='#86878b'] {
+    fill: cv('color.offline');
+  }
+  // ONLINE
+  &[fill='#5a8e6d'] {
+    fill: cv('color.online');
+  }
+  // IDLE
+  &[fill='#d8b575'] {
+    fill: cv('color.idle');
+  }
+  // DND
+  &[fill='#b86163'] {
+    fill: cv('color.dnd');
+  }
+  // STREAMING
+  &[fill='#9147ff'] {
+    fill: cv('color.streaming');
+  }
+}
